@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Bell — Clockmaker's Vault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand"><span class="bellmark">◉</span><div><strong>THE NINTH BELL</strong><small>Clockmaker's Vault · one room · three locks</small></div></div>
+    <div class="hud-stats">
+      <span id="timer" title="Elapsed time">⏱ 00:00</span>
+      <span id="lockstat" title="Door locks open">🔒 0 / 3 locks</span>
+      <span id="hintstat" title="Hints used">✦ 0 hints</span>
+    </div>
+    <nav class="hud-btns">
+      <button id="btn-note" title="Notebook (N)">📓 Notebook</button>
+      <button id="btn-hint" title="Hint (H)">💡 Hint</button>
+      <button id="btn-sound" title="Sound (M)">🔊 Sound</button>
+      <button id="btn-help" title="How to play (?)">? Help</button>
+      <button id="btn-restart" title="Restart (R)">↺ Restart</button>
+    </nav>
+  </header>
+
+  <main id="stage" aria-label="The clockmaker's vault">
+    <div id="room"></div>
+    <div id="tooltip" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="panel-wrap" hidden><div id="panel" role="dialog" aria-modal="true"></div></div>
+    <div id="title-screen" hidden></div>
+    <div id="win-screen" hidden></div>
+  </main>
+
+  <footer id="inventory-bar">
+    <span class="inv-label">INVENTORY</span>
+    <div id="inventory"></div>
+    <p id="objective">Objective: open all three locks on the vault door.</p>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
